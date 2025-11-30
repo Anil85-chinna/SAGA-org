@@ -1,0 +1,4 @@
+package movie_booking_common.common.events;
+import java.util.List;
+
+public record SeatReservedEvent(String bookingId, String showId, List<String> seatIds, boolean reserved, long amount) {}
